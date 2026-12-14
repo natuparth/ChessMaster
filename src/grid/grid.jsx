@@ -1,7 +1,7 @@
 import './grid.css'
 import React, {  Fragment, useEffect, useState } from 'react';
 import { findPossibleMoves, makeAMove ,checkForKingChecked,checkForKingCheckmate } from './useUpdateGrid';
-const _ = require('lodash')
+import _ from 'lodash';
 const pieces = {
     black: {
         pawn: '\u265F',
